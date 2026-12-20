@@ -33,7 +33,7 @@
 
 ### Connect With Me
 
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- **LinkedIn:** [https://linkedin.com](https://www.linkedin.com/in/amilton-bandeira/)
 - **Stack Overflow:** [https://stackoverflow.com](https://stackoverflow.com)
-- **Email:** amilton.braulio@gmail.com
+- **Email:** amiltonbraulioadaobandeira@gmail.com
 
