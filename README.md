@@ -30,10 +30,10 @@
 - **Version Upgrades & Migrations:** Migrating custom addons, views, and data structures smoothly across Odoo releases up to v19.
 
 ---
-
 ### Connect With Me
 
-- **LinkedIn:** [https://linkedin.com](https://www.linkedin.com/in/amilton-bandeira/)
+- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
 - **Stack Overflow:** [https://stackoverflow.com](https://stackoverflow.com)
 - **Email:** amiltonbraulioadaobandeira@gmail.com
+
 
